@@ -23,11 +23,10 @@ For tenet #3, you may be surprised by the number of standard Unix tools that sup
 $ pigz -dc data01.gz | sort -t , -k 2 -V --parallel=12 -S 16G -T /mnt/ssd/tmp | pigz -c > data01.sorted.gz
 ```
 
-Finally, for tenet #4, keep in mind that any utilities that do not support parallel processing can be made to do so using GNU parallel. The example below runs 12 copies of ```grep``` to speed up filtering across a large dataset. If the utility has a long "boot" time (such as DAP), its best to pass a large value to --block-size (100000000 or so) in order to speed things up.
+Finally, for tenet #4, keep in mind that any utilities that do not support parallel processing can be made to do so using GNU parallel. The example below runs 12 copies of ```grep``` to speed up filtering across a large dataset. If the utility has a long start-up time (such as DAP), its best to pass a large value to --block-size (100000000 or so) in order to speed things up.
 ```
 $ pigz -dc data01.gz | parallel --gnu -j 12 --pipe "grep ',1\.1\.'" | pigz -c > data01_1.1.0.0.csv.gz
 ```
 
-At the end of the day, best results come when all of your CPU cores are pegged at 100% and disk IO is as minimal as possible. 
 
 
