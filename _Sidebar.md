@@ -1,6 +1,6 @@
 #### Datasets
- * Forward DNS Records (ANY)
- * Reverse DNS Records (PTR)
+ * [[Forward DNS Records (ANY)|Forward-DNS]]
+ * [[Reverse DNS Records (PTR)|Reverse-DNS]]
  * SSL Certificates (443)
  * More SSL Certificates
  * HTTP Scans (80)
