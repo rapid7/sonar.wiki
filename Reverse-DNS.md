@@ -4,7 +4,9 @@ Project Sonar produces a [Reverse DNS](https://scans.io/study/sonar.rdns) datase
 The data format is a gzip-compressed CSV file. The fields consist of the IP address and PTR value. The command below grabs the first 10 entries from the 2014-12-17 RDNS dataset. A typical dataset contains 1.2 billion records.
 
 ```
-$ curl -s https://scans.io/data/rapid7/sonar.rdns/20141217-rdns.gz | zcat | head -n 10
+$ curl -s https://scans.io/data/rapid7/sonar.rdns/20141217-rdns.gz | \ 
+  zcat | head -n 10
+
 1.0.100.1,1.100.0.1.megaegg.ne.jp
 1.0.100.10,10.100.0.1.megaegg.ne.jp
 1.0.100.100,100.100.0.1.megaegg.ne.jp
