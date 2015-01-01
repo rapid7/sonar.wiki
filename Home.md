@@ -1,5 +1,5 @@
-Project Sonar Documentation
-===========================
+Project Sonar
+=============
 
 Project Sonar is a community effort to improve security through the active analysis of public networks. This includes running scans across public internet-facing systems, organizing the results, and sharing the data with the information security community. 
 
