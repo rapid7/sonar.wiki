@@ -7,6 +7,6 @@
  * UDP Scans
 
 #### Tools
-  * [Zmap](https://scans.io)
+  * [ZMap](https://scans.io)
   * [DAP](https://github.com/rapid7/dap)
   * [Recog](https://github.com/rapid7/recog)
