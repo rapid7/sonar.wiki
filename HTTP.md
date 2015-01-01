@@ -1,4 +1,4 @@
-Project Sonar produces a [HTTP](https://scans.io/study/sonar.http) dataset every week. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for port 80. A collection script is then against every system that returned a positive response. The collection script sends a HTTP ```GET /``` request with the ```Host``` header set to the IP address of the system.
+Project Sonar produces a [HTTP](https://scans.io/study/sonar.http) dataset every week. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for port 80. A collection script is then run against every system that returned a positive response. The collection script sends a HTTP ```GET / HTTP/1.1``` request with the ```Host``` header set to the IP address of the system.
 
 The data format is gzip-compressed JSON, with one record per line, and the complete HTTP response, including the HTTP headers stored as a base64-encoded string in the "data" key. The example below grabs the first 10 results from the 2014-12-23 scan.
 
