@@ -12,6 +12,9 @@ All Project Sonar scans are sourced from one subnet, which can be whitelisted or
 
  * 71.6.216.32/27 (Hosted by CARI.net)
 
+The following IP range was used until December of 2014 and is no longer active:
+  * 198.143.173.160/27 (Hosted by Singlehop.com)
+
 ### Services and collected data
 
 Sonar collects all SSL certificates visible on public IPv4 HTTPS web servers. This data can be used to detect changes such as malicious replacement of certificates or reveal the revocation of a compromised previous certificate. This data is complementary to the Electronic Frontier Foundation's [SSL Observatory](https://www.eff.org/observatory) project. Other purposes include detection of insecurely reused or still actively used revoked certificates. In addition, with the Sonar data one can see all IP addresses / services that claim to represent a particular domain - which in turn can be used for asset identification and detection of malicious certificate usage. Also the certificate fields can be used for soft- and hardware identification in specific situations. The SSL work is being expanded to encompass non-HTTP services, such as STARTTLS-enabled SMTP and IMAP servers.
