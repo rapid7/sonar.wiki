@@ -10,7 +10,7 @@ The key tenets for Sonar data processing:
 
 For tenet #1, consider large datasets such as [[HTTP|HTTP]]. A single file can be 75Gb or more. Decompressing this file is possible, but a waste of space, and there is a good chance that your decompression speed will be faster than the equivalent disk read speed. 
 
-All Sonar data is gzip compressed and we use the ```pigz``` utility to decompress datasets using multiple cores. The output of a processing pipeline should also be piped back into a compression utility whenever possible. In the past we have used the BZ2 algorithm with ```pbzip2```, but the parallel mode of BZ2 is not compatible with many data processing tools (Hadoop, 7z, etc). The gzip format is not particularly efficient, but its widely compatible with the data processing ecosystem. 
+All Sonar data is gzip compressed and we use the ```pigz``` utility to decompress datasets using multiple cores. The output of a processing pipeline should also be piped back into a compression utility whenever possible. In the past we have used the BZ2 algorithm with ```pbzip2```, but the parallel mode of BZ2 is not compatible with many data processing tools (Hadoop, 7z, etc). The gzip format is not particularly efficient, but it is widely compatible with the data processing ecosystem. 
 
 The example below demonstrates an efficient way to extract all results for the 1.1.0.0/16 IP range from the 2014-10-20 [[UDP|UDP]] NetBIOS scan. This will use all available hardware threads and complete much faster than using gzip or zcat on its own. 
 ```
