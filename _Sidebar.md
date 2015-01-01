@@ -11,6 +11,10 @@
  * [DAP](https://github.com/rapid7/dap)
  * [Recog](https://github.com/rapid7/recog)
 
-#### Guides
+#### Help
  * [[Analyzing Datasets|Analyzing Datasets]]
  * [[Automating Downloads|Automating Downloads]]
+
+#### References
+ * [[Similar Projects | Similar-Projects]]
+ * [[Additional Tools | Additional-Tools]]
