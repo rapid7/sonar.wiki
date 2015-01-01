@@ -66,4 +66,4 @@ $ pigz -dc data01.csv.gz | dap csv - header=yes + \
 100.0.110.103,Massachusetts,Randolph,ROB-PC
 ```
 
-This barely scratches the surface of what DAP can do, even though the utility itself is somewhat slow, it can still handle enormous quantities of data when called via GNU Parallel.
+This barely scratches the surface of what DAP can do. To find out more, [grab a copy](https://github.com/rapid7/dap) from Github, and look at the [samples](https://github.com/rapid7/dap/tree/master/samples) directory for example scripts. In addition to processing Sonar data, DAP has support for the WARC format used by CommonCrawl and archive.org.
