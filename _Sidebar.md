@@ -2,9 +2,9 @@
  * [[Forward DNS Records (ANY)|Forward-DNS]]
  * [[Reverse DNS Records (PTR)|Reverse-DNS]]
  * [[SSL Certificates (443)|SSL-Certificates]]
- * More SSL Certificates
- * HTTP Scans (80)
- * UDP Scans
+ * [[More SSL Certificates|More-SSL]]
+ * [[HTTP Scans (80)|HTTP]]
+ * [[UDP Scans|UDP]]
 
 #### Tools
  * [ZMap](https://scans.io)
