@@ -23,7 +23,7 @@ timestamp-ts, saddr, sport, daddr, dport, ipid, ttl, data
 | Name | Probe | Port | Description |
 |:----:|:-----:|:----:|:-----------:|
 | IPMI | [ipmi_623.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/ipmi_623.pkt)      | 623  | IPMI Channel Authorization Request |
-| MDNS | [mdns_5353.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/mdns_5353.pkt)      | 5353 | Multicast DNS (Bonjour) SVC Query            |
+| MDNS | [mdns_5353.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/mdns_5353.pkt)      | 5353 | Multicast DNS (Bonjour) Services Query  |
 | NATPMP  | [natpmp_5351.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/natpmp_5351.pkt)      |  5351     | NATPMP Ping            |
 | NETBIOS  | [netbios_137.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/netbios_137.pkt)      |  137     | NetBIOS Status Request            |
 | NTP Monlist | [ntp_123_monlist.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/ntp_123_monlist.pkt) | 123 | NTP Monlist Request (Mode 7) |
