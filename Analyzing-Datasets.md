@@ -1,5 +1,7 @@
 Project Sonar datasets are a compromise between file size and ease of analysis. With the exception of the [[SSL|SSL-Certificates]] and [[More SSL|More-SSL-Certificates]] datasets, Sonar data is designed to be processed as concurrent streams on a single medium-spec multi-core server.
 
+### Introduction
+
 The key tenets for Sonar data processing:
  1. File input and output should always be compressed to reduce disk IO.
  2. Every line is a unique record and the order of the dataset is not relevant.
@@ -28,5 +30,40 @@ Finally, for tenet #4, keep in mind that any utilities that do not support paral
 $ pigz -dc data01.gz | parallel --gnu -j 12 --pipe "grep ',1\.1\.'" | pigz -c > data01_1.1.0.0.csv.gz
 ```
 
+### DAP: The Data Analysis Pipeline
 
+We built [DAP](https://github.com/rapid7/dap) specifically for processing Sonar datasets. DAP is essentially a command line Map-Reduce utility that can handle all sorts of input formats and data encodings. DAP consumes data and pipes each record through a series of transforms and annotation before emitting the transformed record. DAP prioritizes flexibility over speed, but works great on multi-core systems with GNU Parallel. The example below appends GeoIP information to each record in a CSV dataset.
+```
+$ pigz -dc data01.csv.gz | dap csv - header=yes + geo_ip saddr + json | head -n 1
+```
+```json
+{
+  "saddr.longitude": "139.69000244140625",
+  "saddr.latitude": "35.689998626708984",
+  "saddr.country_name": "Japan",
+  "saddr.country_code3": "JPN",
+  "saddr.country_code": "JP",
+  "timestamp-ts": "1413836995",
+  "saddr": "1.0.100.195",
+  "sport": "137",
+  "daddr": "198.143.173.180",
+  "dport": "36997",
+  "ipid": "11091",
+  "ttl": "50",
+  "data": "e5d88400000000010000000020434b41414141414141414141414141414141414141414141414141414141414100002100010000000000410131393520202020202020202020202000640000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+}
+```
 
+Tweaking this example, we can find the first result where the system is in the United States, hex decode the data field, then parse the NetBIOS response data, select just the IP address, state, city, and decoded NetBIOS hostname, and encode the result in CSV format:
+
+```
+$ pigz -dc data01.csv.gz | dap csv - header=yes + \
+  geo_ip saddr + include saddr.country_code=US + \
+  transform data=hexdecode + decode_netbios_status_reply data + \
+  select saddr saddr.region_name saddr.city data.netbios_hname + \
+  csv | head -n 1
+
+100.0.110.103,Massachusetts,Randolph,ROB-PC
+```
+
+This barely scratches the surface of what DAP can do, but remember that even though the utility itself is somewhat slow, it can still handle enormous quantities of data when called in parallel. 
