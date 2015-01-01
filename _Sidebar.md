@@ -1,4 +1,4 @@
-#### Datasets
+#### Dataset Info
  * [[Forward DNS Records (ANY)|Forward-DNS]]
  * [[Reverse DNS Records (PTR)|Reverse-DNS]]
  * [[SSL Certificates (443)|SSL-Certificates]]
@@ -7,7 +7,7 @@
  * [[UDP Scans|UDP]]
 
 #### Tools
- * [ZMap](https://scans.io)
+ * [ZMap](https://zmap.io)
  * [DAP](https://github.com/rapid7/dap)
  * [Recog](https://github.com/rapid7/recog)
 
