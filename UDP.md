@@ -35,4 +35,5 @@ The table below lists all current and past UDP probes. We use [DAP](https://gith
 | UPNP | [upnp_1900.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/upnp_1900.pkt) | 1900 | UPNP SSDP M-SEARCH Request |
 | WDBRPC | [wdbrpc_17185.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/wdbrpc_17185.pkt) | 17185 | VxWorks Debugger Connect Request | 
 | BACNET | [bacnet_rpm_47808.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/bacnet_rpm_47808.pkt) | 47808 | BACNET RPM Request | 
+| DNS | [dns_53.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/dns_53.pkt) | 53 | DNS bind.version Request |
 | MSSQL | [mssql_1434.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/mssql_1434.pkt) | 1434 | MSSQL Ping | 
