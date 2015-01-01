@@ -1,4 +1,4 @@
-Project Sonar produces a [SSL](https://scans.io/study/sonar.ssl) dataset every week. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for port 443 and then running a collection script against every system that returned a positive response. The data is then compared against the previous scan and any new entries (hosts, names, or certificates) are uploaded to scans.io. 
+Project Sonar produces a [SSL](https://scans.io/study/sonar.ssl) dataset every week. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for port 443 and then running a collection script against every system that returned a positive response. The data is then compared against the previous scan and any new entries (hosts, names, or certificates) are uploaded to scans.io. For SSL certificates on ports other than 443 please see the [[More SSL|More-SSL-Certificates]] dataset.
 
 The data consists of three files per week:
  * ${date}_certs.gz
