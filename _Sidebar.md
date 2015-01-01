@@ -1,4 +1,4 @@
-#### Dataset Info
+#### Dataset Information
  * [[Forward DNS Records (ANY)|Forward-DNS]]
  * [[Reverse DNS Records (PTR)|Reverse-DNS]]
  * [[SSL Certificates (443)|SSL-Certificates]]
