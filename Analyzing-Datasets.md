@@ -32,7 +32,7 @@ $ pigz -dc data01.gz | parallel --gnu -j 12 --pipe "grep ',1\.1\.'" | pigz -c > 
 
 ### DAP: The Data Analysis Pipeline
 
-We built [DAP](https://github.com/rapid7/dap) specifically for processing Sonar datasets. DAP is essentially a command line Map-Reduce utility that can handle all sorts of input formats and data encodings. DAP consumes data and pipes each record through a series of transforms and annotation before emitting the transformed record. DAP prioritizes flexibility over speed, but works great on multi-core systems with GNU Parallel. The example below appends GeoIP information to each record in a CSV dataset.
+We built [DAP](https://github.com/rapid7/dap) specifically for processing Sonar datasets. DAP is essentially a command line Map-Reduce utility that can handle all sorts of input formats and data encodings. DAP consumes data and pipes each record through a series of transforms, filters, and annotations before emitting the modified record. DAP prioritizes flexibility over speed, but works great on multi-core systems with GNU Parallel. The example below appends GeoIP information to each record in a CSV dataset.
 ```
 $ pigz -dc data01.csv.gz | dap csv - header=yes + geo_ip saddr + json | head -n 1
 ```
