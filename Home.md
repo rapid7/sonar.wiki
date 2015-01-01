@@ -1,6 +1,6 @@
 Project Sonar is a community effort to improve security through the active analysis of public networks. This includes running scans across public internet-facing systems, organizing the results, and sharing the data with the information security community. 
 
-Project Sonar gathers data by scanning public IPv4 addresses for common services and extracting useful information from these services. At no point does Sonar bypass any technical barriers or otherwise access non-public-facing computers. We are doing everything possible to reduce our impact on remote networks and we follow the best practices [outlined](https://zmap.io/documentation.html#bestpractices) by the ZMap developers.
+Project Sonar gathers data by scanning public IPv4 addresses for common services and extracting useful information from these services. At no point does Sonar bypass any technical barriers or otherwise access non-public-facing computers. We make every effort reduce our impact on remote networks and we follow the best practices [outlined](https://zmap.io/documentation.html#bestpractices) by the ZMap developers.
 
 All Project Sonar scans are sourced from one subnet, which can be whitelisted or blacklisted at your preference:
  * 71.6.216.32/27 (Hosted by CARI.net)
