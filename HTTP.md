@@ -4,6 +4,7 @@ The data format is gzip-compressed JSON, with one record per line, and the compl
 
 Note that many servers require a known hostname to be sent in the Host header and return a 400 response if only the IP address is sent, as this scan does. We have experimented with a VHOST-enabled scanner (leveraging the [[FDNS|Forward-DNS]] dataset), but this results in over 1.5Tb of compressed data per scan. The current GET scan results in 64Gb or more data per run. 
 
+The current collection script will save up to 150K of data per host.
 
 ```
 $ curl -s https://scans.io/data/rapid7/sonar.http/20141223-http.gz | \ 
@@ -19,4 +20,14 @@ $ curl -s https://scans.io/data/rapid7/sonar.http/20141223-http.gz | \
 {"vhost": "107.183.42.83", "host": "107.183.42.83", "data": "SFRUUC8xLjEgNDAwIEJhZCBSZXF1ZXN0DQpDb250ZW50LVR5cGU6IHRleHQvaHRtbA0KRGF0ZTogV2VkLCAyNCBEZWMgMjAxNCAxMDoyMTo1MSBHTVQNCkNvbm5lY3Rpb246IGNsb3NlDQpDb250ZW50LUxlbmd0aDogMzkNCg0KPGgxPkJhZCBSZXF1ZXN0IChJbnZhbGlkIEhvc3RuYW1lKTwvaDE+", "port": 80, "ip": "107.183.42.83"}
 {"vhost": "50.91.175.10", "host": "50.91.175.10", "data": "", "port": 80, "ip": "50.91.175.10"}
 {"vhost": "23.211.253.196", "host": "23.211.253.196", "data": "SFRUUC8xLjAgNDAwIEJhZCBSZXF1ZXN0DQpTZXJ2ZXI6IEFrYW1haUdIb3N0DQpNaW1lLVZlcnNpb246IDEuMA0KQ29udGVudC1UeXBlOiB0ZXh0L2h0bWwNCkNvbnRlbnQtTGVuZ3RoOiAxOTQNCkV4cGlyZXM6IFdlZCwgMjQgRGVjIDIwMTQgMTA6MjI6MDEgR01UDQpEYXRlOiBXZWQsIDI0IERlYyAyMDE0IDEwOjIyOjAxIEdNVA0KQ29ubmVjdGlvbjogY2xvc2UNCg0KPEhUTUw+PEhFQUQ+CjxUSVRMRT5JbnZhbGlkIFVSTDwvVElUTEU+CjwvSEVBRD48Qk9EWT4KPEgxPkludmFsaWQgVVJMPC9IMT4KVGhlIHJlcXVlc3RlZCBVUkwgIiYjNDc7IiwgaXMgaW52YWxpZC48cD4KUmVmZXJlbmNlJiMzMjsmIzM1OzkmIzQ2OzFiMGFkODE3JiM0NjsxNDE5NDE2NTIxJiM0NjsxZDdiZTc2MQo8L0JPRFk+PC9IVE1MPgo=", "port": 80, "ip": "23.211.253.196"}
+```
+
+A sample request is shown below. Each line is terminated by a CRLF and an extra CRLF is appended to the request.
+
+```
+GET / HTTP/1.1
+Host: ${IP_ADDRESS}
+User-Agent: Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; InfoPath.2)
+Accept-Encoding: none
+Connection: close
 ```
