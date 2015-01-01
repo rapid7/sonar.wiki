@@ -5,7 +5,7 @@ Project Sonar produces a [Forward DNS](https://scans.io/study/sonar.fdns) datase
  * Zone files from COM, INFO, ORG, NET, BIZ, and INFO TLDs
  * Zone files from gTLDs
 
-The data format is a gzip-compressed CSV file. The fields consist of the domain name, record type, and record value. The command below grabs the first 10 entries from the 2014-12-20 FDNS dataset.
+The data format is a gzip-compressed CSV file. The fields consist of the domain name, record type, and record value. The command below grabs the first 10 entries from the 2014-12-20 FDNS dataset. The dataset continues to grow as new sources of domains are added and sizes vary from 600 million to 1.4 billion records.
 
 ```
 $ curl -s https://scans.io/data/rapid7/sonar.fdns/20141220_dnsrecords_all.gz | zcat | head -n 10
