@@ -1,3 +1,1 @@
-Project Sonar is operated by Rapid7, Inc.
-
-Contact: research[at]rapid7.com
+Project Sonar is operated by Rapid7, Inc. Please contact us at research[at]rapid7.com for any questions or comments.
