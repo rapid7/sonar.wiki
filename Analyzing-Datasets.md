@@ -66,4 +66,4 @@ $ pigz -dc data01.csv.gz | dap csv - header=yes + \
 100.0.110.103,Massachusetts,Randolph,ROB-PC
 ```
 
-This barely scratches the surface of what DAP can do, but remember that even though the utility itself is somewhat slow, it can still handle enormous quantities of data when called in parallel. 
+This barely scratches the surface of what DAP can do, even though the utility itself is somewhat slow, it can still handle enormous quantities of data when called via GNU Parallel.
