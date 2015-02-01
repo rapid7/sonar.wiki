@@ -6,5 +6,5 @@ Over the course of the project things have inevitably gone wrong. This page docu
 
 ### Reverse DNS
 
-* A small RDNS jobs are missing from the published dataset due to operational issues. In the case of 2014-11-05 and 2014-11-19, broken datasets had been published that were missing most of the results, and these have since been removed. Between 2014-12-17 and 2015-01-28, two RDNS jobs did not run due to a scheduling issue.
+* A small number of RDNS jobs are missing from the published dataset due to operational issues. In the case of 2014-11-05 and 2014-11-19, broken datasets had been published that were missing most of the results, and these have since been removed. Between 2014-12-17 and 2015-01-28, two RDNS jobs did not run due to a scheduling issue.
 
