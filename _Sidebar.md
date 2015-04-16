@@ -1,6 +1,7 @@
 #### Introduction
  * [[Welcome|Home]]
  * [[Opt Out|Opt-Out]]
+ * [[License|License]]
 
 #### Dataset Information
  * [[Forward DNS Records (ANY)|Forward-DNS]]
