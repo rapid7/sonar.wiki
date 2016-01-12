@@ -6,6 +6,8 @@ Over the course of the project things have inevitably gone wrong. This page docu
 
 * The zmap UDP probe module output was [including](https://github.com/zmap/zmap/pull/246) some of its own outbound traffic. This resulted in ~1000 bogus replies per scan from 2015-02-01 through 2015-02-18. These bogus replies can be filtered from the dataset by excluding packets with a TTL of 255.
 
+* Incorrect BGP announcements caused a subset of the scanning traffic to be mishandled, resulting in a noticeable drop in discovered endpoints across almost all Sonar datasets derived from scanning.
+
 ### Reverse DNS
 
 * A small number of RDNS jobs are missing from the published dataset due to operational issues. In the case of 2014-11-05 and 2014-11-19, broken datasets had been published that were missing most of the results, and these have since been removed. Between 2014-12-17 and 2015-01-28, two RDNS jobs did not run due to a scheduling issue.
