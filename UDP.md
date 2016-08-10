@@ -28,10 +28,10 @@ The table below lists all current and past UDP probes. We use [DAP](https://gith
 | MDNS | [mdns_5353.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/mdns_5353.pkt)      | 5353 | Multicast DNS (Bonjour) Services Query  |
 | NATPMP  | [natpmp_5351.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/natpmp_5351.pkt)      |  5351     | NATPMP Ping            |
 | NETBIOS  | [netbios_137.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/netbios_137.pkt)      |  137     | NetBIOS Status Request            |
-| NTP Monlist | [ntp_123.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/ntp_123_monlist.pkt) | 123 | NTP Monlist Request (Mode 7) |
+| NTP Monlist | [ntp_123.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/ntp_123.pkt) | 123 | NTP Monlist Request (Mode 7) |
 | NTP Readvar | [ntp_123_readvar.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/ntp_123_readvar.pkt) | 123 | NTP Readvar Request (Mode 6) |
 | PORTMAP | [portmap_111.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/portmap_111.pkt) | 111 | SunRPC Portmap Dump Request |
-| SIP | [sip.template](https://github.com/zmap/zmap/blob/master/examples/udp-probes/sip.template)  | 5060 | SIP OPTIONS Request |
+| SIP | [sip_options.tpl](https://github.com/zmap/zmap/blob/master/examples/udp-probes/sip_options.tpl)  | 5060 | SIP OPTIONS Request |
 | UPNP | [upnp_1900.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/upnp_1900.pkt) | 1900 | UPNP SSDP M-SEARCH Request |
 | WDBRPC | [wdbrpc_17185.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/wdbrpc_17185.pkt) | 17185 | VxWorks Debugger Connect Request | 
 | BACNET | [bacnet_rpm_47808.pkt](https://github.com/zmap/zmap/blob/master/examples/udp-probes/bacnet_rpm_47808.pkt) | 47808 | BACNET RPM Request | 
