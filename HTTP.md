@@ -1,6 +1,6 @@
 Project Sonar produces a [HTTP](https://scans.io/study/sonar.http) dataset every week. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for port 80. A collection script is then run against every system that returned a positive response. The collection script sends a HTTP ```GET / HTTP/1.1``` request with the ```Host``` header set to the IP address of the system.
 
-The data format is gzip-compressed JSON, with one record per line, and the complete HTTP response, including the HTTP headers stored as a base64-encoded string in the "data" key. The example below grabs the first 10 results from the 2014-12-23 scan.
+The data format is gzip-compressed JSON, with one record per line, and the complete HTTP response, including the HTTP headers stored as a base64-encoded string in the "data" key. The example below grabs the first 10 results from the 2014-12-09 scan.
 
 Note that many servers require a known hostname to be sent in the Host header and return a 400 response if only the IP address is sent, as this scan does. We have experimented with a VHOST-enabled scanner (leveraging the [[FDNS|Forward-DNS]] dataset), but this results in over 1.5Tb of compressed data per scan. The current GET scan results in 64Gb or more data per run. 
 
