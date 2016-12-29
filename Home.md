@@ -5,9 +5,6 @@ Project Sonar gathers data by scanning public IPv4 addresses for common services
 All Project Sonar scans are sourced from one subnet, which can be whitelisted or blacklisted at your preference:
  * 71.6.216.32/27 (Hosted by CARI.net)
 
-The following IP range was used until December of 2014 and is no longer active:
-  * 198.143.173.160/27 (Hosted by Singlehop.com)
-
 Sonar collects [[SSL Certificates|SSL-Certificates]], [[Web Server|HTTP]] responses, [[DNS|Forward-DNS]] records, and responses from common [[UDP|UDP]] services. We use this data to identify large-scale misconfigurations and vulnerabilities in consumer, enterprise, and critical infrastructure systems.
 
 All Sonar data is provided to the public free of charge in cooperation with the University of Michigan. You can find the data at [Scans.IO](https://scans.io).
