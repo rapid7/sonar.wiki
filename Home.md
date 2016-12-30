@@ -5,6 +5,8 @@ Project Sonar gathers data by scanning public IPv4 addresses for common services
 All Project Sonar scans are sourced from one subnet, which can be whitelisted or blacklisted at your preference:
  * 71.6.216.32/27 (Hosted by CARI.net)
 
+Project Sonar performs its collection activities from AWS EC2 nodes with non-static IP addresses, and as such cannot be readily whitelisted or blacklisted themselves, however it is sufficient to blacklist or whitelist the scan range listed above.
+
 Sonar collects [[SSL Certificates|SSL-Certificates]], [[Web Server|HTTP]] responses, [[DNS|Forward-DNS]] records, and responses from common [[UDP|UDP]] services. We use this data to identify large-scale misconfigurations and vulnerabilities in consumer, enterprise, and critical infrastructure systems.
 
 All Sonar data is provided to the public free of charge in cooperation with the University of Michigan. You can find the data at [Scans.IO](https://scans.io).
