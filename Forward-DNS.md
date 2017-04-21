@@ -1,24 +1,74 @@
-Project Sonar produces a [Forward DNS](https://scans.io/study/sonar.fdns) dataset every two weeks. This data is created by extracting domain names from a number of sources and then sending an ```ANY``` query for each domain. The sources used to build the list of domains include:
+Project Sonar produces a [Forward DNS](https://scans.io/study/sonar.fdns_v2) dataset every week or so. This data is created by extracting domain names from a number of sources and then sending an ```ANY``` query for each domain. The sources used to build the list of domains include:
  * Reverse DNS (PTR) Records
  * Common Name and SubjectAltName fields from SSL Certificates
  * HTML elements and Location headers seen in HTTP responses
- * Zone files from COM, INFO, ORG, NET, BIZ, and INFO TLDs
+ * Zone files from COM, INFO, ORG, NET, BIZ, INFO and other TLDs
  * Zone files from gTLDs
 
-The data format is a gzip-compressed CSV file. The fields consist of the domain name, record type, and record value. The command below grabs the first 10 entries from the 2014-12-20 FDNS dataset. The dataset continues to grow as new sources of domains are added and sizes vary from 600 million to 1.4 billion records.
+The data format is a gzip-compressed JSON file, where each line of the file is a JSON document with attributes for the record name, type, value and time of resolution.  
+
+An example below using `curl`, `pigz` and `jq` to fetch, decompress and pretty print the first 10 records from a study in April 2017:
 
 ```
-$ curl -s https://scans.io/data/rapid7/sonar.fdns/20141220_dnsrecords_all.gz | \
-  zcat | head -n 10
-
-001706.com,a,198.2.204.106
-001706.com,ns,dns1.name-services.com
-001706.com,ns,dns2.name-services.com
-001706.com,ns,dns3.name-services.com
-001706.com,ns,dns4.name-services.com
-001706.com,ns,dns5.name-services.com
-001706.com,soa,dns1.name-services.com info.name-services.com 2002050701 10800 3600 604800 3600
-001707.com,a,23.80.132.68
-001707.com,ns,f1g1ns1.dnspod.net
-001707.com,ns,f1g1ns2.dnspod.net
+$  curl --silent  https://scans.io/data/rapid7/sonar.fdns_v2/20170417-fdns.json.gz | pigz -dc | head -n 10 | jq 
+{
+  "timestamp": "1492468299",
+  "name": "reseauocoz.cluster007.ovh.net",
+  "type": "cname",
+  "value": "cluster007.ovh.net"
+}
+{
+  "timestamp": "1492435280",
+  "name": "isutility.web9.hubspot.com",
+  "type": "cname",
+  "value": "a1049.b.akamai.net"
+}
+{
+  "timestamp": "1492435280",
+  "name": "isutility.web9.hubspot.com",
+  "type": "cname",
+  "value": "webhost9.hubspot.net"
+}
+{
+  "timestamp": "1492436557",
+  "name": "sendv54sxu8f12g.ihance.net",
+  "type": "a",
+  "value": "52.52.156.202"
+}
+{
+  "timestamp": "1492436557",
+  "name": "sendv54sxu8f12g.ihance.net",
+  "type": "a",
+  "value": "54.215.210.155"
+}
+{
+  "timestamp": "1492466485",
+  "name": "shops.myshopify.com",
+  "type": "cname",
+  "value": "shops.myshopify.com"
+}
+{
+  "timestamp": "1492467470",
+  "name": "www.triblocal.com.s3-website-us-east-1.amazonaws.com",
+  "type": "cname",
+  "value": "s3-website-us-east-1.amazonaws.com"
+}
+{
+  "timestamp": "1492442430",
+  "name": "*.2925.com.dycdn.com",
+  "type": "a",
+  "value": "121.201.116.57"
+}
+{
+  "timestamp": "1492401188",
+  "name": "*.2bask.com",
+  "type": "a",
+  "value": "176.31.246.156"
+}
+{
+  "timestamp": "1492418685",
+  "name": "*.51kdyun.com",
+  "type": "a",
+  "value": "50.117.89.173"
+}
 ```
