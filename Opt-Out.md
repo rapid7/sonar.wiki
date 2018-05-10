@@ -1,1 +1,0 @@
-If you like to exclude your network from Project Sonar scans, please let us know by email via research[at]rapid7.com and provide a complete list of your organization's IP addresses and network blocks.
