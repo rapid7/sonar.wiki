@@ -17,9 +17,4 @@
 
 #### Help
  * [[Analyzing Datasets|Analyzing Datasets]]
- * [[Automating Downloads|Automating Downloads]]
  * [[Errors & Artifacts]]
-
-#### References
- * [[Similar Projects | Similar-Projects]]
- * [[Additional Tools | Additional-Tools]]
