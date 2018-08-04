@@ -2,11 +2,11 @@
  * [[Welcome|Home]]
 
 #### Dataset Information
- * [[Forward DNS Records (ANY)|Forward-DNS]]
+ * [[Forward DNS Records|Forward-DNS]]
  * [[Reverse DNS Records (PTR)|Reverse-DNS]]
  * [[SSL Certificates (443)|SSL-Certificates]]
  * [[More SSL Certificates|More-SSL-Certificates]]
- * [[HTTP Scans (80)|HTTP]]
+ * [[HTTP Scans|HTTP]]
  * [[UDP Scans|UDP]]
 
 
