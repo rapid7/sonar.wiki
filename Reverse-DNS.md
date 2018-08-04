@@ -1,0 +1,1 @@
+The reverse DNS data is exactly like the [Forward DNS](Forward DNS) data except that it represents the PTR lookup for all publicly routable IPv4 addresses.
