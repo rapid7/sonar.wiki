@@ -11,4 +11,4 @@ An example of the data:
 0-152-190-90.dyn.estpak.ee,soa,ns8.elion.ee hostmaster.elion.ee 2016110511 28800 7200 604800 86400
 ```
 
-From 2017 until current time a different https://github.com/rapid7/sonar/wiki/Forward-DNS was used.
+From 2017 until current time a different [JSON format](https://github.com/rapid7/sonar/wiki/Forward-DNS) was used.
