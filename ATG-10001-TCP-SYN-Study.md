@@ -1,0 +1,4 @@
+In early 2015, HD Moore performed one of the first publicly accessible research related to Internet-connected gas station tank gauges, [The Internet of Gas Station Tank Gauges](https://blog.rapid7.com/2015/01/22/the-internet-of-gas-station-tank-gauges).  Later that same year, Jon Hart did a follow-up study that probed a little deeper in [The Internet of Gas Station Tank Gauges — Take #2](https://blog.rapid7.com/2015/11/18/the-internet-of-gas-station-tank-gauges-take-2).  The following year, Jon took another look to see what had changed, if anything, in [The Internet of Gas Station Tank Gauges -- Final Take?](https://blog.rapid7.com/2016/11/17/the-internet-of-gas-station-tank-gauges-take-3/).  
+
+The data for all 3 of these studies was released as a CSV of the IPv4 addresses that responded positively to our SYN scan, indicating that the port was open.
+
