@@ -1,0 +1,1 @@
+javascript:'''merhaba'''><img src='x' onerror=alert(1);
