@@ -1,5 +1,3 @@
-# UDP Scans
-
 The data referenced in this document can be found in the [UDP Scans](https://opendata.rapid7.com/sonar.udp/) section of the Rapid7 Open Data website.
 
 ## Summary
