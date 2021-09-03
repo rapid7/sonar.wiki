@@ -1,4 +1,12 @@
-Project Sonar produces a ["More SSL"](https://scans.io/study/sonar.moressl) dataset every week. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for ports 25, 143, 465, 993, and 995. A collection script is then run against every system that returned a positive response. This scan includes all SSL data except for [[port 443|SSL-Certificates]] and handles STARTTLS as necessary. The data is then compared against the previous scan and any new entries (hosts, names, or certificates) are uploaded to scans.io. 
+# More SSL Certificates
+
+The data referenced in this document can be found in the [More SSL Certificates](https://opendata.rapid7.com/sonar.moressl/) section of the Rapid7 Open Data website.
+
+## Summary
+
+Project Sonar produces a ["More SSL"](https://opendata.rapid7.com/sonar.moressl/)) dataset for every TLS enabled study on an attypical port of when running against protocols that typically use STARTTLS. This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for ports such as 25, 143, 465, 993, and 995. A collection script is then run against every system that returned a positive response. This scan includes all SSL data except for [[port 443|SSL-Certificates]] and handles STARTTLS as necessary. The data is then compared against the previous scan and any new entries (hosts, names, or certificates) are uploaded to scans.io. 
+
+## Data format / schema
 
 The data consists of three files per week:
  * ${date}\_${ssl/starttls}\_${port}_certs.gz
