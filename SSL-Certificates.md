@@ -1,5 +1,3 @@
-# SSL Certificates
-
 The data referenced in this document can be found in the [SSL Certificates](https://opendata.rapid7.com/sonar.ssl/) section of the Rapid7 Open Data website.
 
 ## Summary
