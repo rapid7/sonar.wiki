@@ -3,9 +3,12 @@
 The data referenced in this document can be found in the [SSL Certificates](https://opendata.rapid7.com/sonar.ssl/) section of the Rapid7 Open Data website.
 
 ## Summary
+
 Project Sonar produces a [SSL Certificate](https://opendata.rapid7.com/sonar.ssl/) dataset for every TLS enabled study that we perform.
 
 This data is gathered by first performing a TCP SYN scan across the entire IPv4 address space for study's network port and then running a collection script against every system that returned a positive response. The data is then compared against the previous scan and any new entries (hosts, names, or certificates) are uploaded to Open data. 
+
+## Data format / schema
 
 The data consists of three files per study:
  * ${date}_certs.gz
