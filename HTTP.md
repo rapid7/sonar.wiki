@@ -1,5 +1,3 @@
-# HTTP
-
 The data referenced in this document can be found in the [HTTP GET Responses](https://opendata.rapid7.com/sonar.http/) and [HTTPS GET Responses](https://opendata.rapid7.com/sonar.https/) sections of the Rapid7 Open Data website.
 
 ## Summary
