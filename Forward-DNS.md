@@ -1,5 +1,3 @@
-# Forward DNS
-
 The data referenced in this document can be found in the [Forward DNS](https://opendata.rapid7.com/sonar.fdns_v2/) section of the Rapid7 Open Data website.
 
 ## Summary
