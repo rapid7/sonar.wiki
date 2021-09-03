@@ -1,9 +1,17 @@
-Project Sonar produces a [Forward DNS](https://scans.io/study/sonar.fdns_v2) dataset every week or so. This data is created by extracting domain names from a number of sources and then sending an ```ANY``` query for each domain. The sources used to build the list of domains include:
+# Forward DNS
+
+The data referenced in this document can be found in the [Forward DNS](https://opendata.rapid7.com/sonar.fdns_v2/) section of the Rapid7 Open Data website.
+
+## Summary
+Project Sonar produces a [Forward DNS](https://opendata.rapid7.com/sonar.fdns_v2/) dataset every week or so. This data is created by extracting domain names from a number of sources and then sending an ```ANY``` query for each domain. The sources used to build the list of domains include:
  * Reverse DNS (PTR) Records
  * Common Name and SubjectAltName fields from SSL Certificates
  * HTML elements and Location headers seen in HTTP responses
  * Zone files from COM, INFO, ORG, NET, BIZ, INFO and other TLDs
  * Zone files from gTLDs
+
+## Data format / schema
+The dataset schema document can be found [here](https://opendata.rapid7.com/study/sonar.fdns_v2/sonar.fdns_v2.schema.json)
 
 The data format is a gzip-compressed JSON file, where each line of the file is a JSON document with attributes for the record name, type, value and time of resolution.  
 
