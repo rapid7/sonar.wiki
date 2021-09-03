@@ -1,1 +1,1 @@
-Please refer to [Rapid7 OpenData](https://opendata.rapid7.com/about/)
+Please refer to [Rapid7 Open Data](https://opendata.rapid7.com/about/)
